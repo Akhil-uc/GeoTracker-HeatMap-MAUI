@@ -1,0 +1,29 @@
+```gitignore
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# MAUI
+platforms/**/bin/
+platforms/**/obj/
+
+# Android
+*.apk
+*.aab
+
+# Mac
+.DS_Store
+
+# Rider
+.idea/
+
+# VSCode
+.vscode/
+
+# SQLite local DB
+*.db3
+*.sqlite
